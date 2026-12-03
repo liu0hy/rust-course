@@ -36,7 +36,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-e5ee9c27.js";
+            window.path_to_searchindex_js = "../searchindex-a8a2eb68.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-2f1f2f2c.js"></script>
@@ -224,7 +224,7 @@ let arr = [1, 2, 3, 4, 5];
 
 let s3: &amp;[i32] = &amp;arr[1..3];
 <span class="boring">}</span></code></pre>
-<p>这段代码就可以正常通过，原因在于这些切片引用的大小在编译器都是已知的。</p>
+<p>这段代码就可以正常通过，原因在于这些切片引用的大小在编译期都是已知的。</p>
 <h2 id="总结"><a class="header" href="#总结">总结</a></h2>
 <p>我们常常说使用切片，实际上我们在用的是切片的引用，我们也在频繁说使用字符串，实际上我们在使用的也是字符串切片的引用。</p>
 <p>总之，切片在 Rust 中是动态大小类型 DST，是无法被我们直接使用的，而我们在使用的都是切片的引用。</p>
